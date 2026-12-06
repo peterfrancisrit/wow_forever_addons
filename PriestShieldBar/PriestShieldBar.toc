@@ -1,0 +1,4 @@
+## Interface: 16001
+## Title: Priest Shield Bar
+## Notes: Tracks remaining absorption on the priest and a friendly group focus.
+Core.lua
