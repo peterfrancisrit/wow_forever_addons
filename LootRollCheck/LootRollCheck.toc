@@ -1,0 +1,4 @@
+## Interface: 16001
+## Title: Loot Roll Check
+## Notes: Shows group loot rolls and checks Need against equipped gear and recorded profession skills.
+Core.lua
